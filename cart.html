@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito - Plantitas CGuerrero</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="products.html">Productos</a>
+      <a href="cart.html">Carrito 🛒 <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="carrito">
+    <h2>Tu Carrito</h2>
+    <div id="cart-items"></div>
+    <p>Total de artículos: <span id="total-items">0</span></p>
+    <p>Costo total: $<span id="total-price">0</span> COP</p>
+
+    <button id="checkout">Pagar</button>
+    <button onclick="window.location.href='products.html'">Continuar comprando</button>
+  </main>
+</body>
+</html>
